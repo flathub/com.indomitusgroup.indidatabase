@@ -38,5 +38,5 @@ modules:
       - install -Dm644 LICENSE -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}
     sources:
       - type: archive
-        url: https://downloads.indomitusgroup.com/indidatabase/indidatabase-1.17.0-linux-x86_64.tar.gz
-        sha256: 37b3ea368844d008d5e3bee05a35417bcfc289752384ea7d17e85b2969de5b4b
+        url: https://downloads.indomitusgroup.com/indidatabase/indidatabase-1.20.0-linux-x86_64.tar.gz
+        sha256: eecb2dfe33e9252d3e739b3fcc1f55936a8456157c79f37a3ef2199bc15b5cd2
